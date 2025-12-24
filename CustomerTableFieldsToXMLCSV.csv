@@ -1,0 +1,3 @@
+entity,column1,column2,column3,column4,column5,column6,column7,column8,column9,column10,column11,column12,column13
+BUT0ID,COUNTRY,ENTRY_DATE,IDNUMBER,IDNUMBER,IDNUMBER,INSTITUTE,REGION,TYPE,TYPE,VALID_DATE_FROM,VALID_DATE_FROM,VALID_DATE_TO,VALID_DATE_TO
+GetCustomerChangesResponse XML,CountryCodeValue,UpDt,IssuedIdentValue,PermitNum,GIIN,Issuer,StateProv,PermitTypeCode,IssuedIdentType,IssueDt,EffDt,ExpDt,ExpDt
